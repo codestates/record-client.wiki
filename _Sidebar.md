@@ -5,8 +5,7 @@
 기획
 - [Requirements](Requirements)
 - [DB schema](DB-schema)
-- [Prototype](Prototype)
-- [Wireframe](Wireframe)
+- [Prototype/Wireframe](Prototype-Wireframe)
 - [UI Design](UI-Design)
 - [Fanal View](Final-View)
 - [API](API)
