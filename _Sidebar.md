@@ -12,4 +12,4 @@
 - [API](API)
 - [FlowChart](FlowChart)
 
-[기술 레퍼런스]
+[기술 레퍼런스](Reference)
