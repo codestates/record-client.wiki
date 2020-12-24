@@ -7,7 +7,7 @@
 - [DB schema](DB-schema)
 - [Prototype/Wireframe](Prototype-Wireframe)
 - [UI Design](UI-Design)
-- [Fanal View](Final-View)
+- [Final View](Final-View)
 - [API](API)
 - [FlowChart](FlowChart)
 
