@@ -20,6 +20,21 @@
 - react : 추후 추가 
 - 기타 서버사이드 버전: 추후 추가
 
+## module list
+package.json()
+- 클라이언트 사이드:  react / react-routerdom, axios, redux
+- 서버사이드: node.js / express / (express-session)/ mysql/ mysql2/ sequelize / sequelize-cli / nodemon
+- 배포: AWS, S3(클라이언트), E3(서버), RDS(데이터베이스), pm2
+- 인증: jwt
+- 기타: concurrently(클라 서버 동시에), dotenv, morgan, (body-parser, cookie-parser), cors
+
+버전 맞추기 : 최신버전, lts를 위주로
+- react / react-routerdom / axios / redux
+- node.js / express / (express-session) / mysql / mysql2 / sequelize / sequelize-cli / nodemon
+- AWS, S3(클라이언트), E3(서버), RDS(데이터베이스), pm2
+- jwt
+- concurrently(클라 서버 동시에), dotenv, morgan, (body-parser, cookie-parser), cors
+
 ## 디자인 패턴
 - MVC 패턴
 
