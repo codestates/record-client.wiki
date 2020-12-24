@@ -1,6 +1,7 @@
 팀
 - [Worklog](Worklog)
 - [Team Rule](Team-Rule)
+- [SR 작성 내용 공유](SR-공유용-페이지)
 
 기획
 - [Requirements](Requirements)
