@@ -7,6 +7,12 @@
 
 
 ## Server(백엔드분들 작성해주세요)
-- Bare requirement:
+- Bare requirement: {
+                     서버 배포: s3/ec2/rds,
+                     users: 회원가입/로그인/로그아웃/OAuth(일반로그인/소셜로그인)/회원정보페이지/회원탈퇴,
+                     posts: 글쓰기/글수정/글삭제/태그등록/태그삭제/검색,
+                     comments: 댓글작성/댓글수정/댓글삭제
+                    }
+
 - Advanced:
 - Nightmare:
