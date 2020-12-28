@@ -25,5 +25,5 @@
 - DELETE /comments / :id / remove : 댓글삭제
 
 # tags 요청 / 응답
-- POST / posts / tags : 태그 등록 
-- DELETE / posts / tags / :id / remove : 태그삭제 
+- POST / tags / create : 태그 등록 
+- DELETE / tags / :id / remove : 태그삭제 
