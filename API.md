@@ -17,10 +17,13 @@
 - PUT / posts / :id / update : 글수정
 - DELETE / posts / :id / remove : 글삭제
 - POST / posts / search : 검색 
-- POST / posts / tags : 태그 등록 
-- DELETE / posts / tags / :id / remove : 태그삭제 
+
 
 # comments 요청 / 응답 
 - POST / comments / create : 댓글등록
 - PUT / comments / :id / update : 댓글수정
 - DELETE /comments / :id / remove : 댓글삭제
+
+# tags 요청 / 응답
+- POST / posts / tags : 태그 등록 
+- DELETE / posts / tags / :id / remove : 태그삭제 
