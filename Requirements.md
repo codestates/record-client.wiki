@@ -6,13 +6,12 @@
 - Nightmare: ?
 
 
-## Server(백엔드분들 작성해주세요)
-- Bare requirement: {
-                     서버 배포: s3/ec2/rds,
-                     users: 회원가입/로그인/로그아웃/OAuth(일반로그인/소셜로그인)/회원정보페이지/회원탈퇴,
-                     posts: 글쓰기/글수정/글삭제/태그등록/태그삭제/검색,
-                     comments: 댓글작성/댓글수정/댓글삭제
-                    }
+## Server
+- Bare requirement: 
+1. AWS deploy: s3/ec2/rds
+2. users: 회원가입/로그인/로그아웃/OAuth(토큰로그인)/회원정보페이지/회원탈퇴
+3. posts: 글쓰기/글수정/글삭제
+4. comments: 댓글작성/댓글수정/댓글삭제
 
-- Advanced:
-- Nightmare:
+- Advanced: OAuth(소셜로그인)/태그등록/태그삭제/검색
+- Nightmare: ?
