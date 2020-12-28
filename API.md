@@ -11,7 +11,6 @@
 - GET / users / auth : 인증
 - POST / users / login : 로그인
 - GET / users / mypage : 회원정보 페이지
-- DELETE / users / mypage / resign : 회원탈퇴  
 
 # posts 요청 / 응답
 - POST  / posts / create : 글등록 
