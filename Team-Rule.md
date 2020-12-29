@@ -5,7 +5,7 @@
 - 영어로 작성
 
 ## branch 규칙 (두 단어 이상이면 snake-case)
-- feature / login (추가한 기능)
+- feature /(task card num)/ login (추가한 기능)
 - fix / readme (수정한 파일)
 
 ## 변수 이름 -Camel-case-
