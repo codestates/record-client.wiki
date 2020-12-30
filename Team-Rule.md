@@ -1,6 +1,6 @@
 ## commit message 규칙
 - [title] / (task card num) / body
-- (예제 추가)
+- ex) [client]/21/loginRequest
 - edit : (편집한 파일)
 - 영어로 작성
 
